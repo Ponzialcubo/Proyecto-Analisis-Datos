@@ -1,0 +1,33 @@
+INSIGHTS Y RECOMENDACIONES
+
+1. El 27% de los clientes tienen una suscripción activa, lo que representa una oportunidad para aumentar la fidelización mediante campañas específicas.
+
+2. El 43% de las compras se realizan con descuento aplicado, lo que sugiere que las promociones tienen un impacto significativo en las ventas.
+
+3. La categoría "Clothing" es la más vendida y la que más ingresos genera, representando el 45% de las ventas y el 44.7% del gasto total.
+
+4. La temporada de "Spring" concentra el 26% de las compras, pero "Fall" es la que más gasto genera, con un 25.75% del total.
+
+5. El método de pago más utilizado es "Credit Card" (18% de los clientes), pero hay una distribución relevante entre otros métodos como PayPal y Bank Transfer.
+
+6. La talla "M" es la más popular, con el 45% de las ventas, lo que puede orientar el stock y las compras futuras.
+
+7. El color "Olive" es el más vendido, aunque solo representa el 5% del total, lo que indica una alta diversidad de preferencias en colores.
+
+8. La frecuencia de compra más común es "Every 3 Months" (15%), lo que puede ayudar a planificar campañas de remarketing.
+
+9. El tipo de envío más utilizado es "Free Shipping" (17%), lo que refuerza la importancia de ofrecer envíos gratuitos para aumentar la conversión.
+
+10. Los 5 estados con más clientes concentran aproximadamente el X% del total (ajusta este valor según tu cálculo), lo que permite focalizar acciones comerciales en esas regiones.
+
+RECOMENDACIONES
+
+- Potenciar las campañas de suscripción y fidelización para aumentar el porcentaje de clientes recurrentes.
+
+- Mantener y optimizar las promociones, ya que tienen un impacto directo en el volumen de ventas.
+
+- Ajustar el inventario priorizando las tallas y colores más demandados.
+
+- Analizar la rentabilidad de los métodos de pago y considerar incentivos para los menos utilizados.
+
+- Focalizar campañas de marketing en las temporadas y ubicaciones con mayor potencial de crecimiento.
